@@ -1,0 +1,5 @@
+#[win32]
+mod foo {
+    #[library("foo.dll")]
+    extern fn Bar(#[in] hwnd: Windows::Win32::HWND) -> HRESULT;
+}
